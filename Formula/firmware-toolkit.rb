@@ -3,8 +3,8 @@ class FirmwareToolkit < Formula
 
   desc "Back up, patch and repair the 8BitDo Ultimate 2C Wireless firmware (1.09)"
   homepage "https://github.com/arithon-f/8bitdo-ultimate-2c-toolkit"
-  url "https://github.com/arithon-f/8bitdo-ultimate-2c-toolkit/archive/refs/tags/v1.2.0.tar.gz"
-  sha256 "5d5445a32c8d010554d1aaac9e5b1ab03c33ae970b550bc74abd3a8ce49df97f"
+  url "https://github.com/arithon-f/8bitdo-ultimate-2c-toolkit/archive/refs/tags/v1.3.0.tar.gz"
+  sha256 "d6cea09029fe545e878eb8987f21c58c75f14dc03e32a456709d40787a6cf9ed"
   license "GPL-3.0-or-later"
 
   depends_on :macos

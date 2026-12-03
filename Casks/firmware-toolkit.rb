@@ -1,9 +1,9 @@
 cask "firmware-toolkit" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "1.2.0"
-  sha256 arm:   "5aa973fdb3423c72dd11be6e8bba43d55a70ce51e6936c90dddf8e6ad2b4227b",
-         intel: "d432a77709e755adcda52ccde121e139e7bf035f5b194f6fabc426d3c2ec2b9c"
+  version "1.3.0"
+  sha256 arm:   "f1de1c635616a8ef54b9546497cb88737a484119c4cf60e912337ff6e2963f03",
+         intel: "74fe6d425e0709fb9dcdc51d729372dae17ecf0e483cc1f01da4115e4be2d10b"
 
   url "https://github.com/arithon-f/8bitdo-ultimate-2c-toolkit/releases/download/v#{version}/firmware-toolkit-#{version}-macos-#{arch}.zip"
   name "Firmware Toolkit"
